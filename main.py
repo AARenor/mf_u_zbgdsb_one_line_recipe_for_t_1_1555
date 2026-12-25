@@ -6,7 +6,7 @@ TEXT = "Simmer chicken stock with garlic 10 minutes, cook noodles 2 minutes, add
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
